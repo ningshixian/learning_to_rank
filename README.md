@@ -1,3 +1,7 @@
+> **已归档（2027-01）**：本仓已与姊妹仓合并升级为 [embedding-rerank-lab](https://github.com/ningshixian/embedding-rerank-lab)（中文 FAQ/检索最小可复现基准与选型笔记），后续更新都在新仓。本仓历史含上游 vendored 整包/拷贝实现，新仓已全部移除、不迁移副本，归属见新仓 ATTRIBUTION.md。本仓只读留档。
+>
+> ---
+
 # learning_to_rank
 
 排序学习（Learning to Rank）实验仓：从经典 LTR 到 RAG rerank 的损失与示例整理。
